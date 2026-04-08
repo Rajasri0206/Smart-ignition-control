@@ -1,12 +1,12 @@
-# 🚗 Smart Ignition Control System 🔐
+#  Smart Ignition Control System 
 
-## 📌 Overview
+##  Overview
 The Smart Ignition Control System is an IoT-based vehicle security solution designed to prevent unauthorized access and reduce accidents caused by unlicensed drivers.  
 It uses **biometric authentication (fingerprint)** and can be extended with **driver’s license verification, GSM alerts, and GPS tracking**.
 
 ---
 
-## 🎯 Objectives
+##  Objectives
 - Prevent unauthorized vehicle ignition
 - Reduce unlicensed driving
 - Improve road safety
@@ -14,16 +14,16 @@ It uses **biometric authentication (fingerprint)** and can be extended with **dr
 
 ---
 
-## ⚙️ Features
-- 🔐 Fingerprint-based authentication
-- 🚫 Blocks ignition for unauthorized users
-- 📩 GSM alert system (future enhancement)
-- 📍 GPS tracking (future enhancement)
-- 🧩 Modular and scalable IoT design
+##  Features
+-  Fingerprint-based authentication
+-  Blocks ignition for unauthorized users
+-  GSM alert system (future enhancement)
+-  GPS tracking (future enhancement)
+-  Modular and scalable IoT design
 
 ---
 
-## 🛠️ Technologies Used
+##  Technologies Used
 - Arduino
 - C++
 - Arduino Libraries
@@ -33,7 +33,7 @@ It uses **biometric authentication (fingerprint)** and can be extended with **dr
 
 ---
 
-## 🧠 How It Works
+##  How It Works
 1. User places finger on sensor  
 2. System verifies fingerprint  
 3. If authenticated → Ignition ON  
@@ -41,7 +41,7 @@ It uses **biometric authentication (fingerprint)** and can be extended with **dr
 
 ---
 
-## 📁 Project Structure
+##  Project Structure
 Smart-Ignition-Control/
 │── README.md
 │── code/
